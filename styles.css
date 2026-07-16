@@ -439,6 +439,18 @@ a:focus-visible, button:focus-visible, summary:focus-visible {
   left: 0;
   color: var(--ink-3);
 }
+.svc-bundle-note {
+  margin-top: 1.5rem;
+  font-size: 0.9375rem;
+  color: var(--ink-2);
+  padding: 0.875rem 1rem;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+}
+.svc-bundle-save {
+  color: var(--ink-3);
+  font-size: 0.875rem;
+}
 .svc-panel-foot {
   display: flex;
   justify-content: space-between;

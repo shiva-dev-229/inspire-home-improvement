@@ -187,7 +187,7 @@ document.documentElement.classList.add('js');
   var pinned = null; /* month locked in by click/tap */
 
   var listNames = function (names) {
-    if (names.length === rows.length) return 'all four trades are running';
+    if (names.length === rows.length) return 'all services are running';
     if (!names.length) return 'the crew is off the road';
     if (names.length === 1) return names[0].toLowerCase();
     return names.slice(0, -1).join(', ').toLowerCase() + ' and ' +

@@ -62,7 +62,7 @@ in [DESIGN-SPEC.md](DESIGN-SPEC.md).
 | What | Where |
 |---|---|
 | Prices ("From $____") | `index.html` — search for `price-blank`, replace the `____` |
-| Phone / email / hours | `index.html` — search for `402-2737` or `improvewithinspire` |
+| Phone / email / hours | `index.html` — search for `352-1808` or `improvewithinspire` |
 | Service copy & scope lists | `index.html` — the `svc-panel` blocks |
 | Season windows | `index.html` — `data-from`/`data-to` on `.cal-row` (3=Mar … 11=Nov) and the bar's `grid-column` |
 | Colors / fonts | `styles.css` — token block at the top |

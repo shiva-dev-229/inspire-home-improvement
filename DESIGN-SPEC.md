@@ -80,7 +80,7 @@ calendar → about (#about) → why (#why, 4 trust blocks) → faq → quote
 (#quote, giant italic tel: number) → contact (#contact, details grid +
 underline-field form) → footer (crew: Shivansh Upadhyay, Shaurya Thakur,
 Ashwin Balaji; no team section, no ghost wordmark, no photo/gallery section).
-Hours: Mon–Sun, 7am–6pm. Contact: (262) 402-2737 /
+Hours: Mon–Sun, 7am–6pm. Contact: (262) 352-1808 /
 improvewithinspire@gmail.com. Footer bottom credits @shiva-dev-229 (GitHub).
 
 ## Behavior (script.js)
