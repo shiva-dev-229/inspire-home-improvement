@@ -273,9 +273,27 @@ document.documentElement.classList.add('js');
       return;
     }
 
-    /* TODO: wire this up to a backend or form service (e.g. Formspree,
-       Netlify Forms, or a mailto pipeline) before launch. */
-    setStatus('Thanks — we got it. We’ll call you back within one business day.');
+    var val = function (id) {
+      var el = form.querySelector('#' + id);
+      return el ? el.value.trim() : '';
+    };
+
+    var subject = 'Quote request — ' + val('qf-service');
+    var body = [
+      'Name: '    + val('qf-name'),
+      'Phone: '   + val('qf-phone'),
+      'Email: '   + (val('qf-email') || '—'),
+      'Service: ' + val('qf-service'),
+      '',
+      val('qf-message') || '(no message)'
+    ].join('\n');
+
+    window.location.href = 'mailto:improvewithinspire@gmail.com'
+      + '?subject=' + encodeURIComponent(subject)
+      + '&body='    + encodeURIComponent(body);
+
+    setStatus('Opening your email app…');
     form.reset();
   });
 })();
+
